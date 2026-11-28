@@ -1,0 +1,16 @@
+{
+  "name": "hc-control-agente",
+  "version": "1.4.0",
+  "description": "Agente de HC Control: deja controlar este PC desde el celular emparejado",
+  "main": "agente.js",
+  "private": true,
+  "scripts": {
+    "start": "node agente.js",
+    "test": "node --test pruebas/*.test.js"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4",
+    "ws": "8.18.3"
+  }
+}
+

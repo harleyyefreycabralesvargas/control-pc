@@ -1,0 +1,21 @@
+# Secretos: nunca al repositorio
+.env
+.env.*
+!.env.example
+keystore.properties
+*.jks
+*.keystore
+local.properties
+# Compilación
+build/
+.gradle/
+.idea/
+node_modules/
+.next/
+.vercel/
+dist/
+out/
+*.apk
+*.aab
+*.log
+*.tsbuildinfo

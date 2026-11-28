@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HC Control</string>
+    <string name="tile_bloquear">Bloquear PC</string>
+    <string name="canal_envio">Envío de archivos</string>
+</resources>
